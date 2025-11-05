@@ -1,0 +1,4 @@
+{
+  "name": "Interactive Timeline Scheduler",
+  "description": "An interactive timeline application for hourly data entry. It displays different schedules, or 'systems', in a tabbed view. The interface features a dark-themed grid where users can directly input values for each hour within a specific band. The time range is focused from 8:00 to 17:00."
+}
